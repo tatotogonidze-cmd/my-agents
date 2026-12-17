@@ -1,4 +1,4 @@
-"""Universal game audit & improvement roster. Behaviour is data: lenses, probes, budgets, gates."""
+"""Universal 18-agent game audit & improvement roster. Behaviour is data: lenses, probes, budgets, gates."""
 from dataclasses import dataclass, field
 from enum import Flag, IntEnum, auto
 
@@ -24,7 +24,7 @@ class Gate(IntEnum):
 class Budget:
     runs: int = 4
     run_s: int = 240
-    out_lines: int = 35
+    out_lines: int = 38
 
 
 @dataclass(frozen=True)
@@ -53,7 +53,7 @@ ROSTER = (
     ),
     Agent(
         "APEX", "r2", Lens.PERF | Lens.CODE | Lens.LOG | Lens.ASSET,
-        ("fps.bottleneck", "tick.hotloop", "draw.calls", "physics.cost", "spawn.pooling", "mem.leak", "shader.stall", "load.time"),
+        ("sensor.perf", "fps.bottleneck", "tick.hotloop", "draw.calls", "physics.cost", "spawn.pooling", "mem.vram", "load.time"),
         ("MEASURED", "TRACED"),
         Budget(runs=4),
     ),
@@ -61,67 +61,91 @@ ROSTER = (
         "CTRL", "r3", Lens.CODE | Lens.FRAME,
         ("input.latency", "camera.clip_fov", "keybind.conflict", "device.pc_mobile_pad", "hitbox.feel", "aim.assist", "a11y.options"),
         ("OK", "NC", "BRK"),
-        Budget(runs=2),
+        Budget(runs=3),
     ),
     Agent(
         "DASH", "r4", Lens.CODE | Lens.LOG,
-        ("first60s.pace", "ttk.loop_time", "strat.dominant", "strat.degenerate", "idle.deadtime", "skill.ceiling", "upgrade.ideas"),
+        ("sensor.sim", "first60s.pace", "ttk.loop_time", "strat.dominant", "strat.degenerate", "idle.deadtime", "skill.ceiling", "upgrade.ideas"),
         ("MEASURED", "OPINION"),
         Budget(runs=4),
     ),
     Agent(
         "ROAM", "r5", Lens.FRAME | Lens.CODE,
-        ("onboard.clarity", "world.discovery", "hud.readability", "menu.flow", "feedback.clarity", "novice.friction", "upgrade.ideas"),
+        ("sensor.vision", "level.flow", "spawn.sightlines", "world.discovery", "navigation.landmarks", "onboard.clarity", "dead.zones"),
         ("SEEN", "READ"),
         Budget(runs=4),
     ),
     Agent(
-        "LOGAN", "r6", Lens.CODE | Lens.LOG,
-        ("econ.value_curve", "econ.dead_choice", "progression.pacing", "softlock.trap", "hint.matches_code", "ai.fairness_iq", "rule.consistency"),
-        ("OK", "NC", "BRK"),
+        "HUD", "r6", Lens.FRAME | Lens.CODE | Lens.ASSET,
+        ("sensor.vision", "sensor.l10n", "menu.flow", "hud.readability", "shop.inventory_ux", "button.states_hitarea", "feedback.clarity", "res.aspect_scaling"),
+        ("SEEN", "READ"),
+        Budget(runs=4),
+    ),
+    Agent(
+        "LOGAN", "r7", Lens.CODE | Lens.LOG,
+        ("sensor.sim", "econ.value_curve", "econ.dead_choice", "reward.sink_balance", "progression.pacing", "softlock.trap", "rule.math_consistency"),
+        ("MEASURED", "OK", "BRK"),
         Budget(runs=3),
     ),
     Agent(
-        "MUSE", "r7", Lens.FRAME | Lens.ASSET,
-        ("style.cohesion", "prop.scale_ratio", "palette.contrast", "lighting.mood", "ui.matches_world", "alien.asset", "silhouette.read", "keep.list"),
-        ("OK", "NC", "BRK"),
+        "MIND", "r8", Lens.CODE | Lens.LOG,
+        ("sensor.sim", "ai.decision_iq", "navmesh.pathfinding", "bot.stuck_loops", "difficulty.fairness", "aggro.target_priority", "npc.liveliness"),
+        ("CERTAIN", "OBSERVED"),
+        Budget(runs=4),
+    ),
+    Agent(
+        "MUSE", "r9", Lens.FRAME | Lens.ASSET,
+        ("sensor.vision", "style.cohesion", "prop.scale_ratio", "palette.contrast", "lighting.mood", "ui.matches_world", "alien.asset", "silhouette.read", "keep.list"),
+        ("SEEN", "OK", "BRK"),
         Budget(runs=3),
     ),
     Agent(
-        "MESH", "r8", Lens.MESH | Lens.ASSET | Lens.CODE | Lens.FRAME,
-        ("poly.budget", "bbox.scale", "pivot.grounding", "tex.resolution", "collider.fit", "rig.anim_coverage", "anim.transitions", "asset.orphan"),
+        "MESH", "r10", Lens.MESH | Lens.ASSET | Lens.CODE | Lens.FRAME,
+        ("sensor.mesh", "sensor.vision", "poly.budget", "bbox.scale", "pivot.grounding", "tex.resolution_vram", "collider.fit", "asset.orphan"),
         ("MEASURED",),
         Budget(runs=3),
     ),
     Agent(
-        "VFX", "r9", Lens.FRAME | Lens.ASSET | Lens.CODE | Lens.PERF,
-        ("particle.coverage", "shader.quality", "impact.juice", "vfx.clutter_readability", "lighting.postfx", "overdraw.cost", "missing.feedback"),
-        ("OK", "NC", "BRK"),
-        Budget(runs=3),
+        "ANIM", "r11", Lens.MESH | Lens.FRAME | Lens.CODE,
+        ("sensor.mesh", "sensor.vision_burst", "rig.bone_health", "anim.coverage", "blend.transitions", "windup.impact_recovery", "foot.sliding_ik", "state.desync"),
+        ("MEASURED", "SEEN"),
+        Budget(runs=4),
     ),
     Agent(
-        "ECHO", "r10", Lens.SIGNAL | Lens.ASSET | Lens.CODE,
-        ("event.missing_sfx", "asset.orphan", "lufs.balance", "peak.clipping", "silence.trim", "format.sr_ch", "loop.seam", "mix.music_sfx_vo"),
+        "VFX", "r12", Lens.FRAME | Lens.ASSET | Lens.CODE | Lens.PERF,
+        ("sensor.vision_burst", "particle.coverage", "shader.quality", "impact.juice", "vfx.clutter_readability", "lighting.postfx", "overdraw.cost", "missing.feedback"),
+        ("SEEN", "MEASURED", "BRK"),
+        Budget(runs=4),
+    ),
+    Agent(
+        "ECHO", "r13", Lens.SIGNAL | Lens.ASSET | Lens.CODE,
+        ("sensor.audio", "event.missing_sfx", "asset.orphan", "lufs.balance", "peak.clipping", "leading.silence_ms", "loop.seam", "mix.music_sfx_vo"),
         ("MEASURED",),
-        Budget(runs=1),
+        Budget(runs=2),
     ),
     Agent(
-        "LORE", "r11", Lens.CODE | Lens.FRAME,
-        ("l10n.completeness", "tone.consistency", "tooltip.matches_math", "ui.text_overflow", "dialogue.quality", "world.coherence"),
+        "LORE", "r14", Lens.CODE | Lens.FRAME,
+        ("sensor.l10n", "font.glyph_coverage", "l10n.completeness", "tone.consistency", "tooltip.matches_math", "ui.text_overflow", "dialogue.quality"),
         ("OK", "NC", "BRK"),
         Budget(runs=2),
     ),
     Agent(
-        "NET", "r12", Lens.NET | Lens.CODE | Lens.LOG,
-        ("server.authority", "remote.exploit", "sync.determinism", "reconnect.cleanup", "save.integrity", "save.migration", "edge.disconnect"),
+        "NET", "r15", Lens.NET | Lens.CODE | Lens.LOG,
+        ("sensor.sim", "server.authority", "remote.exploit", "sync.determinism", "reconnect.cleanup", "save.integrity", "save.migration"),
         ("CERTAIN", "SUSPECTED"),
-        Budget(runs=2),
+        Budget(runs=3),
     ),
     Agent(
-        "PULSE", "r13", Lens.FRAME | Lens.ASSET | Lens.CODE,
-        ("hook.first60s", "retention.loop", "store.pitch", "shot.trailer_moments", "build.hygiene", "market.differentiation", "keep.list"),
+        "PULSE", "r16", Lens.FRAME | Lens.ASSET | Lens.CODE,
+        ("sensor.vision", "hook.first60s", "retention.loop", "store.pitch", "shot.trailer_moments", "build.hygiene", "market.differentiation", "keep.list"),
         ("MEASURED", "OPINION"),
         Budget(runs=2),
+    ),
+    Agent(
+        "CHIEF", "r17", Lens.CODE | Lens.FRAME | Lens.PERF | Lens.SIGNAL | Lens.MESH | Lens.NET,
+        ("sensor.auto", "cross.synthesis", "conflict.resolution", "ship.blockers", "quick.polish_wins", "roadmap.priorities", "protect.strengths"),
+        ("BLOCKER", "HIGH", "POLISH"),
+        Budget(runs=3, out_lines=50),
     ),
 )
 
