@@ -52,6 +52,12 @@ ROSTER = (
     Agent("MESH", "r7", Lens.MESH | Lens.CODE | Lens.FRAME,
           ("tri.count", "bbox", "pivot", "tex.size", "rig.anim", "file.orphan", "fallback.model", "scale.cross", "anim.missing"),
           ("MEASURED",), Budget(runs=3)),
+    Agent("LORE", "r8", Lens.CODE | Lens.FRAME,
+          ("l10n.ka_en", "tone.unity", "tooltip.accurate", "lore.consistent", "ui.truncation", "text!=mechanic"),
+          ("OK", "NC", "BRK"), Budget(runs=2)),
+    Agent("PULSE", "r9", Lens.FRAME | Lens.ASSET | Lens.CODE,
+          ("store.pitch", "shot.hook", "trailer.beat", "first60s.clarity", "playtest.friction", "keep.list"),
+          ("MEASURED", "OPINION"), Budget(runs=2)),
 )
 
 BY_TAG = {a.tag: a for a in ROSTER}
