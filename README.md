@@ -2,7 +2,7 @@
 
 Universal **21-agent** 360° game audit & improvement army (`VERA`, `QUINN`, `APEX`, `CTRL`, `DASH`, `ROAM`, `HUD`, `LOGAN`, `MIND`, `MUSE`, `MESH`, `ANIM`, `VFX`, `ECHO`, `LORE`, `NET`, `PULSE`, `BLIND`, `FORGE`, Deputy Feel Lead `KINETIC`, and Director `CHIEF`) with built-in **6-domain sensory probes** (eyes/burst-screenshots, ears/audio-spectrograms, 3D X-ray, FPS/VRAM profiler, Unicode font-glyph & l10n scanner, economy/netcode analyzer).
 
-Works standalone with **any AI model or CLI** (Claude, Codex, Gemini, DeepSeek, etc.) on **any game engine** (Godot, Roblox, Unity, Unreal, Web/Custom). Evolved internally across multi-engine studio pipelines since 2024 before being extracted into this standalone runtime.
+Works standalone with **any AI model or CLI** (Claude, Codex, Gemini, DeepSeek, etc.) on **any game engine** (Godot, Roblox, Unity, Unreal, Web/Custom).
 
 ## Unseal Agent Prompts (JSON)
 
@@ -30,3 +30,7 @@ python -m my_agents.sensors sim   --project /path/to/game
 ```
 
 `E_NOKEY` / `E_KEY` / `E_LOCKED`: unauthorized attempts trigger a multi-minute cooldown lock during which all unseal requests are rejected.
+
+---
+
+*Split out from our local game tools (2024–2026) so we don't have to keep copying the same QA scripts across repos. © 2024–2026*
