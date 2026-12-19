@@ -25,13 +25,19 @@ def tasks(tags, secret):
 
 
 def main():
+    from .vault import check_lock, trip_lock
+    try:
+        check_lock()
+    except PermissionError as e:
+        sys.exit(str(e))
     secret = os.environ.get("MY_AGENTS_KEY", "")
     if not secret:
-        sys.exit("E_NOKEY")
+        rem = trip_lock()
+        sys.exit(f"E_NOKEY | E_LOCKED ({rem}s)")
     try:
         json.dump(tasks(sys.argv[1:], secret), sys.stdout, ensure_ascii=False, indent=1)
-    except PermissionError:
-        sys.exit("E_KEY")
+    except PermissionError as e:
+        sys.exit(str(e))
     except KeyError as e:
         sys.exit("E_TAG %s" % e)
 
