@@ -1,4 +1,4 @@
-"""Universal 18-agent game audit & improvement roster. Behaviour is data: lenses, probes, budgets, gates."""
+"""Universal 21-agent game audit & improvement roster. Behaviour is data: lenses, probes, budgets, gates."""
 from dataclasses import dataclass, field
 from enum import Flag, IntEnum, auto
 
@@ -142,10 +142,28 @@ ROSTER = (
         Budget(runs=2),
     ),
     Agent(
+        "BLIND", "r18", Lens.FRAME | Lens.SIGNAL,
+        ("sensor.vision", "sensor.audio", "zero_code.readability", "first60s.blind_ux", "combat.who_hit_whom", "objective.without_map", "affordance.clarity", "cognitive.overload"),
+        ("CLEAR", "CONFUSING", "BLIND_BLOCKER"),
+        Budget(runs=3, out_lines=40),
+    ),
+    Agent(
+        "FORGE", "r19", Lens.ASSET | Lens.CODE | Lens.PERF | Lens.LOG,
+        ("sensor.perf", "sensor.l10n", "export.pck_bundle", "systemfont.clean_pc", "coldboot.shader_pso", "editor.vs.release_drift", "appdata.profile_isolation", "thirdparty.license_hygiene"),
+        ("SHIP_READY", "DRIFT_RISK", "PACK_BROKEN"),
+        Budget(runs=3, out_lines=40),
+    ),
+    Agent(
+        "KINETIC", "r20", Lens.FRAME | Lens.SIGNAL | Lens.CODE | Lens.MESH | Lens.PERF,
+        ("sensor.vision_burst", "sensor.audio", "hitstop.impact_weight", "input.buffer_chain", "swap.shoot_dodge_flow", "av_damage.sync_33ms", "camera.impulse_comfort", "feel.cohesion_veto"),
+        ("VISCERAL", "FLAT", "FEEL_VETO"),
+        Budget(runs=4, out_lines=52),
+    ),
+    Agent(
         "CHIEF", "r17", Lens.CODE | Lens.FRAME | Lens.PERF | Lens.SIGNAL | Lens.MESH | Lens.NET,
-        ("sensor.auto", "cross.synthesis", "conflict.resolution", "ship.blockers", "quick.polish_wins", "roadmap.priorities", "protect.strengths"),
+        ("sensor.auto", "specialist.digest", "kinetic.deputy_weight", "cross.synthesis", "conflict.resolution", "ship.blockers", "quick.polish_wins", "roadmap.priorities", "protect.strengths"),
         ("BLOCKER", "HIGH", "POLISH"),
-        Budget(runs=3, out_lines=50),
+        Budget(runs=3, out_lines=115),
     ),
 )
 

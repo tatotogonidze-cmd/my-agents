@@ -1,14 +1,14 @@
 # my-agents
 
-Universal **18-agent** 360° game audit & improvement army (`VERA`, `QUINN`, `APEX`, `CTRL`, `DASH`, `ROAM`, `HUD`, `LOGAN`, `MIND`, `MUSE`, `MESH`, `ANIM`, `VFX`, `ECHO`, `LORE`, `NET`, `PULSE`, `CHIEF`) with built-in **6-domain sensory probes** (eyes/burst-screenshots, ears/audio-spectrograms, 3D X-ray, FPS/VRAM profiler, Unicode font-glyph & l10n scanner, economy/netcode analyzer).
+Universal **21-agent** 360° game audit & improvement army (`VERA`, `QUINN`, `APEX`, `CTRL`, `DASH`, `ROAM`, `HUD`, `LOGAN`, `MIND`, `MUSE`, `MESH`, `ANIM`, `VFX`, `ECHO`, `LORE`, `NET`, `PULSE`, `BLIND`, `FORGE`, Deputy Feel Lead `KINETIC`, and Director `CHIEF`) with built-in **6-domain sensory probes** (eyes/burst-screenshots, ears/audio-spectrograms, 3D X-ray, FPS/VRAM profiler, Unicode font-glyph & l10n scanner, economy/netcode analyzer).
 
 Works standalone with **any AI model or CLI** (Claude, Codex, Gemini, DeepSeek, etc.) on **any game engine** (Godot, Roblox, Unity, Unreal, Web/Custom).
 
 ## Unseal Agent Prompts (JSON)
 
 ```bash
-MY_AGENTS_KEY=... python -m my_agents                  # all 18 universal game agents
-MY_AGENTS_KEY=... python -m my_agents VFX ANIM ECHO    # selected specialists
+MY_AGENTS_KEY=... python -m my_agents                        # all 21 universal game agents
+MY_AGENTS_KEY=... python -m my_agents KINETIC BLIND FORGE    # selected specialists
 ```
 
 ## Sensory Toolkit (Read-Only on Target Game)

@@ -849,6 +849,9 @@ TAG_TO_SENSORS: Dict[str, Tuple[str, ...]] = {
     "LORE": ("l10n",),
     "NET": ("sim",),
     "PULSE": ("vision", "l10n"),
+    "BLIND": ("vision", "audio"),
+    "FORGE": ("perf", "l10n", "mesh"),
+    "KINETIC": ("vision", "audio", "perf"),
     "CHIEF": ("perf", "audio", "mesh", "l10n", "sim"),
 }
 
