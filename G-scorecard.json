@@ -1,0 +1,49 @@
+{
+  "action": "Thrust",
+  "contract": "linear_thrust",
+  "weapon_required": true,
+  "weapon_hands": "both",
+  "frames": [
+    1,
+    37
+  ],
+  "fps": 60.0,
+  "key_frames": [
+    1,
+    10,
+    13,
+    33
+  ],
+  "gameplay_contract": {
+    "pass": true,
+    "sweep_az_span_deg": 0.0,
+    "min_req_az_deg": 0.0,
+    "max_active_elev_deg": 1.5,
+    "mean_active_elev_deg": 1.5,
+    "max_req_elev_deg": 25.0,
+    "peak_angvel_dps": 0.0,
+    "min_req_angvel_dps": 0.0,
+    "apex_frame": 1,
+    "max_tip_forward_m": 1.94
+  },
+  "biomechanics": {
+    "pass": true,
+    "max_wb_R_deg": 20.9,
+    "max_wb_L_deg": 22.3,
+    "max_tw_R_deg": 78.8,
+    "max_tw_L_deg": 68.4,
+    "min_chest_cm": 22.3,
+    "min_sole_cm": 0.2
+  },
+  "weapon_lock": {
+    "pass": true,
+    "max_ge_R_cm": 0.0,
+    "max_ge_L_cm": 0.01,
+    "mean_hand_sep_cm": 12.3,
+    "mean_palm_Z_R": -0.98,
+    "mean_palm_Z_L": -0.94,
+    "mean_palm_cos_R": null,
+    "mean_palm_cos_L": null
+  },
+  "overall_pass": true
+}

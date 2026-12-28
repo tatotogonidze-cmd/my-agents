@@ -1,0 +1,175 @@
+{
+  "F": {
+    "samples": 37,
+    "tip_span_cm": 21.49999620682328,
+    "forward_from_start_cm": 21.499994022986456,
+    "chest_relative_span_cm": 20.534350974828985,
+    "tip_max_from_chest_m": 1.9439557210973364,
+    "tip_peak_frame": 23.0,
+    "tip_rise_cm": 7.200001999235162,
+    "tip_side_span_cm": 1.599998772144093,
+    "L": {
+      "min_forearm_cm": 22.821386279744285,
+      "max_grip_error_mm": 0.09320464483498976,
+      "grip_slide_axial_mm": 0.0006814480248418242,
+      "foot_span_mm": 0.00024117654499186548,
+      "toe_span_mm": 0.0002420209315126296,
+      "elbow_flexion_deg": [
+        63.80764094113369,
+        80.45181763625322
+      ],
+      "upper_arm_length_span_mm": 0.0003932307524601164,
+      "forearm_length_span_mm": 0.0002481294117673283
+    },
+    "R": {
+      "min_forearm_cm": 30.20628390524743,
+      "max_grip_error_mm": 0.0007223484854955815,
+      "grip_slide_axial_mm": 0.0006610726719369353,
+      "foot_span_mm": 0.0002106785310478484,
+      "toe_span_mm": 0.00025208932772336666,
+      "elbow_flexion_deg": [
+        104.15179326986605,
+        117.70984039758275
+      ],
+      "upper_arm_length_span_mm": 0.0004662606526428803,
+      "forearm_length_span_mm": 0.0002454166630749821
+    }
+  },
+  "G": {
+    "samples": 37,
+    "tip_span_cm": 21.499990241676148,
+    "forward_from_start_cm": 21.499988057839303,
+    "chest_relative_span_cm": 20.534345009681854,
+    "tip_max_from_chest_m": 1.9439556614458637,
+    "tip_peak_frame": 23.0,
+    "tip_rise_cm": 7.200001292646441,
+    "tip_side_span_cm": 1.5999957919118541,
+    "L": {
+      "min_forearm_cm": 22.321015028530137,
+      "max_grip_error_mm": 0.09338283652874074,
+      "grip_slide_axial_mm": 0.000813320822856678,
+      "foot_span_mm": 0.00024117654499186548,
+      "toe_span_mm": 0.0002420209315126296,
+      "elbow_flexion_deg": [
+        34.80673143375177,
+        53.26302945311417
+      ],
+      "upper_arm_length_span_mm": 0.0004572756481246998,
+      "forearm_length_span_mm": 0.0002775585150882609
+    },
+    "R": {
+      "min_forearm_cm": 37.16908106890219,
+      "max_grip_error_mm": 0.0006509868189559419,
+      "grip_slide_axial_mm": 0.0008795519140791797,
+      "foot_span_mm": 0.0002106785310478484,
+      "toe_span_mm": 0.00025208932772336666,
+      "elbow_flexion_deg": [
+        103.20197294822039,
+        116.05959912310877
+      ],
+      "upper_arm_length_span_mm": 0.00041584950472017823,
+      "forearm_length_span_mm": 0.0003463767678235641
+    }
+  },
+  "F8": {
+    "samples": 289,
+    "tip_span_cm": 21.4999962068233,
+    "forward_from_start_cm": 21.499994022986478,
+    "chest_relative_span_cm": 20.534350974828985,
+    "tip_max_from_chest_m": 1.9439557210973368,
+    "tip_peak_frame": 23.0,
+    "tip_rise_cm": 7.200001999235162,
+    "tip_side_span_cm": 1.5999987721440943,
+    "L": {
+      "min_forearm_cm": 22.82138627974428,
+      "max_grip_error_mm": 0.2235392079116246,
+      "grip_slide_axial_mm": 0.0760104622003488,
+      "foot_span_mm": 0.0005529732292943864,
+      "toe_span_mm": 0.0007028911339372568,
+      "elbow_flexion_deg": [
+        63.80764094113372,
+        80.45181763625322
+      ],
+      "upper_arm_length_span_mm": 0.00039323075240460525,
+      "forearm_length_span_mm": 0.00024812941171181713
+    },
+    "R": {
+      "min_forearm_cm": 30.206283905247446,
+      "max_grip_error_mm": 0.22291202756520856,
+      "grip_slide_axial_mm": 0.06418007182940055,
+      "foot_span_mm": 0.0012149952381671797,
+      "toe_span_mm": 0.0012362460410699516,
+      "elbow_flexion_deg": [
+        104.15179326986608,
+        117.70984039758278
+      ],
+      "upper_arm_length_span_mm": 0.00046626065280941376,
+      "forearm_length_span_mm": 0.00024541666290844866
+    }
+  },
+  "G8": {
+    "samples": 289,
+    "tip_span_cm": 21.499990241676148,
+    "forward_from_start_cm": 21.499988057839303,
+    "chest_relative_span_cm": 20.534345009681832,
+    "tip_max_from_chest_m": 1.9439556614458642,
+    "tip_peak_frame": 23.0,
+    "tip_rise_cm": 7.200001292646441,
+    "tip_side_span_cm": 1.5999957919118541,
+    "L": {
+      "min_forearm_cm": 22.32101502853015,
+      "max_grip_error_mm": 0.2277872267468537,
+      "grip_slide_axial_mm": 0.0832768627909708,
+      "foot_span_mm": 0.0005529732292943864,
+      "toe_span_mm": 0.0007028911339372568,
+      "elbow_flexion_deg": [
+        34.80673143375177,
+        53.26302945311416
+      ],
+      "upper_arm_length_span_mm": 0.00045727564806918863,
+      "forearm_length_span_mm": 0.0002775585153103055
+    },
+    "R": {
+      "min_forearm_cm": 37.16908106890222,
+      "max_grip_error_mm": 0.20317890449352508,
+      "grip_slide_axial_mm": 0.07194705454005579,
+      "foot_span_mm": 0.0012149952381671797,
+      "toe_span_mm": 0.0012362460410699516,
+      "elbow_flexion_deg": [
+        103.20197294822039,
+        116.05959912310877
+      ],
+      "upper_arm_length_span_mm": 0.00041584950494222284,
+      "forearm_length_span_mm": 0.00034637676787907523
+    }
+  },
+  "immutable_world_tracks": [
+    "DEF-root",
+    "DEF-hips",
+    "DEF-spine.001",
+    "DEF-spine.002",
+    "DEF-spine.003",
+    "DEF-neck",
+    "DEF-head",
+    "DEF-thigh.L",
+    "DEF-shin.L",
+    "DEF-foot.L",
+    "DEF-toe.L",
+    "DEF-thigh.R",
+    "DEF-shin.R",
+    "DEF-foot.R",
+    "DEF-toe.R"
+  ],
+  "sha256": "ae250e4b0b9b919811eb21c3db006a15c67573a4a52270f6a3b7d2b61ef4030f",
+  "skin_max_error_mm": 0.0008493934005914501,
+  "checks": {
+    "unchanged_inputs": true,
+    "body_and_legs_exact": true,
+    "forward": true,
+    "clearance": true,
+    "grasp": true,
+    "feet": true,
+    "official": true,
+    "pair": true
+  }
+}
