@@ -1,0 +1,12 @@
+{
+  "right_attributes_exact": true,
+  "original_joints_weights_exact": true,
+  "existing_faces_exact": true,
+  "modified_left_positions": 4,
+  "added_left_vertices": 2760,
+  "hand_separation_lower_bound_mm": 29.195481919334966,
+  "right_display_mm": [
+    0.025022556648731466,
+    0.16878786038240692
+  ]
+}
