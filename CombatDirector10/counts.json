@@ -1,0 +1,31 @@
+{
+  "roster": {
+    "human": 10,
+    "dwarf": 10,
+    "orc": 10
+  },
+  "contact_participants": 30,
+  "matchups": {
+    "human -> orc": 30,
+    "human -> dwarf": 26,
+    "dwarf -> human": 30,
+    "orc -> human": 19,
+    "dwarf -> orc": 20,
+    "orc -> dwarf": 27
+  },
+  "types": {
+    "2": 90,
+    "1": 62
+  },
+  "defense": {
+    "block": 65,
+    "counter": 34,
+    "evade": 5
+  },
+  "attacks": {
+    "vault": 45,
+    "comet": 13,
+    "cyclone": 28,
+    "drive": 18
+  }
+}
