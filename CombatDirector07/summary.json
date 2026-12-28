@@ -1,0 +1,40 @@
+{
+  "decisions": {
+    "actors": 30,
+    "choices": 54,
+    "defense": {
+      "block": 27,
+      "counter": 24,
+      "evade": 3
+    },
+    "attacks": {
+      "comet": 8,
+      "cyclone": 14,
+      "vault": 20,
+      "drive": 12
+    },
+    "extra_swings": 11
+  },
+  "low_energy": {
+    "actors": 30,
+    "choices": 64,
+    "defense": {
+      "evade": 31,
+      "block": 23,
+      "counter": 10
+    },
+    "attacks": {
+      "drive": 22,
+      "comet": 7,
+      "vault": 24,
+      "cyclone": 11
+    },
+    "extra_swings": 7
+  },
+  "max_length_variation_mm": 2.55351295663786e-11,
+  "airborne_actors": 26,
+  "contacts": {
+    "blade": 55,
+    "shield": 31
+  }
+}
