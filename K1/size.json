@@ -1,0 +1,26 @@
+{
+  "J2": {
+    "bytes": 154416,
+    "bin_bytes": 97632,
+    "channels": 192,
+    "samplers": 192,
+    "accessors": 191,
+    "sha256": "ee5baabfe5430591b1ba5da39c8c48bfda8f30a41fd897ecba283a521500fe2d"
+  },
+  "K1": {
+    "bytes": 106840,
+    "bin_bytes": 54588,
+    "channels": 157,
+    "samplers": 155,
+    "accessors": 175,
+    "sha256": "46508599a666548464d07fc65598a6fd034f197f5d6094dc28dced9a1a310b88"
+  },
+  "saved_bytes": 47576,
+  "saved_percent": 30.810278727592998,
+  "model_sha256": "04c591d4d37ecfefa03e31a89582ec42465562a5df774745dbd6319f04612063",
+  "keys_in": 7104,
+  "constant": 84,
+  "keys_out": 3585,
+  "default_omitted": 35,
+  "plateau_removed": 460
+}

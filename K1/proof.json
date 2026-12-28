@@ -1,0 +1,14 @@
+{
+  "scalar_float32_bit_matches": 23680,
+  "tracks": 192,
+  "nonconstant_intervals_unchanged": 3309,
+  "identical_node_defaults_and_bind_matrices": true,
+  "same_time_grid": true,
+  "identical_measurement_files": {
+    "contact.csv": true,
+    "finger-pairs.json": true,
+    "tip-motion.json": true,
+    "collision.json": true
+  },
+  "model_bytes": 656668
+}
