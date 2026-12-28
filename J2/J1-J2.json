@@ -1,0 +1,90 @@
+{
+  "J1": {
+    "samples": 289,
+    "tip_span_cm": 21.499990241676148,
+    "forward_from_start_cm": 21.499988057839303,
+    "chest_relative_span_cm": 20.534345009681832,
+    "tip_max_from_chest_m": 1.9439556614458642,
+    "tip_peak_frame": 23.0,
+    "tip_rise_cm": 7.200001292646441,
+    "tip_side_span_cm": 1.5999957919118541,
+    "L": {
+      "min_forearm_cm": 22.32101502853015,
+      "max_grip_error_mm": 0.2277872267468537,
+      "grip_slide_axial_mm": 0.0832768627909708,
+      "foot_span_mm": 0.0005529732292943864,
+      "toe_span_mm": 0.0007028911339372568,
+      "elbow_flexion_deg": [
+        34.80673143375177,
+        53.26302945311416
+      ],
+      "upper_arm_length_span_mm": 0.00045727564806918863,
+      "forearm_length_span_mm": 0.0002775585153103055
+    },
+    "R": {
+      "min_forearm_cm": 37.16908106890222,
+      "max_grip_error_mm": 0.20317890449352508,
+      "grip_slide_axial_mm": 0.07194705454005579,
+      "foot_span_mm": 0.0012149952381671797,
+      "toe_span_mm": 0.0012362460410699516,
+      "elbow_flexion_deg": [
+        103.20197294822039,
+        116.05959912310877
+      ],
+      "upper_arm_length_span_mm": 0.00041584950494222284,
+      "forearm_length_span_mm": 0.00034637676787907523
+    }
+  },
+  "J2": {
+    "samples": 289,
+    "tip_span_cm": 21.499990241676148,
+    "forward_from_start_cm": 21.499988057839303,
+    "chest_relative_span_cm": 20.534345009681832,
+    "tip_max_from_chest_m": 1.9439556614458642,
+    "tip_peak_frame": 23.0,
+    "tip_rise_cm": 7.200001292646441,
+    "tip_side_span_cm": 1.5999957919118541,
+    "L": {
+      "min_forearm_cm": 22.32101502853015,
+      "max_grip_error_mm": 0.2277872267468537,
+      "grip_slide_axial_mm": 0.0832768627909708,
+      "foot_span_mm": 0.0005529732292943864,
+      "toe_span_mm": 0.0007028911339372568,
+      "elbow_flexion_deg": [
+        34.80673143375177,
+        53.26302945311416
+      ],
+      "upper_arm_length_span_mm": 0.00045727564806918863,
+      "forearm_length_span_mm": 0.0002775585153103055
+    },
+    "R": {
+      "min_forearm_cm": 37.16908106890222,
+      "max_grip_error_mm": 0.20317890449352508,
+      "grip_slide_axial_mm": 0.07194705454005579,
+      "foot_span_mm": 0.0012149952381671797,
+      "toe_span_mm": 0.0012362460410699516,
+      "elbow_flexion_deg": [
+        103.20197294822039,
+        116.05959912310877
+      ],
+      "upper_arm_length_span_mm": 0.00041584950494222284,
+      "forearm_length_span_mm": 0.00034637676787907523
+    }
+  },
+  "animation_sha256": "ee5baabfe5430591b1ba5da39c8c48bfda8f30a41fd897ecba283a521500fe2d",
+  "torso_lower_bound_mm": 21.281689254131535,
+  "checks": {
+    "immutable_body": true,
+    "forward": true,
+    "forearms": true,
+    "grip": true,
+    "feet": true,
+    "torso": true,
+    "surface": true,
+    "all_ten_move": true,
+    "unchanged_model": true,
+    "unchanged_other_tracks": true,
+    "separate": true,
+    "pair": true
+  }
+}

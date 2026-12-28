@@ -1,0 +1,182 @@
+{
+  "DEF-pinky.01.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 5.001729938330523,
+    "moved_over_01mm": 384,
+    "outside_mm": 0.0
+  },
+  "DEF-pinky.02.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 3.8915830803210376,
+    "moved_over_01mm": 272,
+    "outside_mm": 0.0
+  },
+  "DEF-pinky.03.R": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.050474494856906,
+    "moved_over_01mm": 160,
+    "outside_mm": 0.0
+  },
+  "DEF-ring.01.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.950532785653948,
+    "moved_over_01mm": 388,
+    "outside_mm": 0.0
+  },
+  "DEF-ring.02.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.313900330712557,
+    "moved_over_01mm": 274,
+    "outside_mm": 0.0
+  },
+  "DEF-ring.03.R": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.366780541478974,
+    "moved_over_01mm": 161,
+    "outside_mm": 0.0
+  },
+  "DEF-middle.01.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.843840237529427,
+    "moved_over_01mm": 388,
+    "outside_mm": 0.0
+  },
+  "DEF-middle.02.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.444965399447876,
+    "moved_over_01mm": 276,
+    "outside_mm": 0.0
+  },
+  "DEF-middle.03.R": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.477521099851392,
+    "moved_over_01mm": 163,
+    "outside_mm": 0.0
+  },
+  "DEF-index.01.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.898068670763131,
+    "moved_over_01mm": 388,
+    "outside_mm": 0.0
+  },
+  "DEF-index.02.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.393116087360054,
+    "moved_over_01mm": 275,
+    "outside_mm": 0.0
+  },
+  "DEF-index.03.R": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.4324934551335438,
+    "moved_over_01mm": 163,
+    "outside_mm": 0.0
+  },
+  "DEF-thumb.01.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 5.106002826888657,
+    "moved_over_01mm": 387,
+    "outside_mm": 0.0
+  },
+  "DEF-thumb.02.R": {
+    "weighted_vertices": 154,
+    "tip_mm": 3.2138975293734293,
+    "moved_over_01mm": 276,
+    "outside_mm": 0.0
+  },
+  "DEF-thumb.03.R": {
+    "weighted_vertices": 168,
+    "tip_mm": 1.6955560289790466,
+    "moved_over_01mm": 165,
+    "outside_mm": 0.0
+  },
+  "DEF-pinky.01.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 5.0017312122188935,
+    "moved_over_01mm": 384,
+    "outside_mm": 0.0
+  },
+  "DEF-pinky.02.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 3.891580437648033,
+    "moved_over_01mm": 272,
+    "outside_mm": 0.0
+  },
+  "DEF-pinky.03.L": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.0504713692462997,
+    "moved_over_01mm": 160,
+    "outside_mm": 0.0
+  },
+  "DEF-ring.01.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.950533538207313,
+    "moved_over_01mm": 388,
+    "outside_mm": 0.0
+  },
+  "DEF-ring.02.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.3138990804240605,
+    "moved_over_01mm": 274,
+    "outside_mm": 0.0
+  },
+  "DEF-ring.03.L": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.366780313953732,
+    "moved_over_01mm": 161,
+    "outside_mm": 0.0
+  },
+  "DEF-middle.01.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.843839695084257,
+    "moved_over_01mm": 388,
+    "outside_mm": 0.0
+  },
+  "DEF-middle.02.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.4449593023892096,
+    "moved_over_01mm": 276,
+    "outside_mm": 0.0
+  },
+  "DEF-middle.03.L": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.4775175780928516,
+    "moved_over_01mm": 163,
+    "outside_mm": 0.0
+  },
+  "DEF-index.01.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.89807502791902,
+    "moved_over_01mm": 388,
+    "outside_mm": 0.0
+  },
+  "DEF-index.02.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 4.393121218746358,
+    "moved_over_01mm": 275,
+    "outside_mm": 0.0
+  },
+  "DEF-index.03.L": {
+    "weighted_vertices": 168,
+    "tip_mm": 2.432497917223343,
+    "moved_over_01mm": 163,
+    "outside_mm": 0.0
+  },
+  "DEF-thumb.01.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 5.106006674758634,
+    "moved_over_01mm": 387,
+    "outside_mm": 0.0
+  },
+  "DEF-thumb.02.L": {
+    "weighted_vertices": 154,
+    "tip_mm": 3.213900572852075,
+    "moved_over_01mm": 276,
+    "outside_mm": 0.0
+  },
+  "DEF-thumb.03.L": {
+    "weighted_vertices": 168,
+    "tip_mm": 1.6955583326457695,
+    "moved_over_01mm": 165,
+    "outside_mm": 0.0
+  }
+}

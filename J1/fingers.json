@@ -1,0 +1,132 @@
+{
+  "pinky.R": {
+    "bones": [
+      "DEF-pinky.01.R",
+      "DEF-pinky.02.R",
+      "DEF-pinky.03.R"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      35.11477880387047,
+      27.60211859744117,
+      23.503829320513212
+    ]
+  },
+  "ring.R": {
+    "bones": [
+      "DEF-ring.01.R",
+      "DEF-ring.02.R",
+      "DEF-ring.03.R"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      40.02846797474191,
+      31.761612338509096,
+      27.12957901120099
+    ]
+  },
+  "middle.R": {
+    "bones": [
+      "DEF-middle.01.R",
+      "DEF-middle.02.R",
+      "DEF-middle.03.R"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      41.84493284556734,
+      33.31238903270978,
+      28.39893590415098
+    ]
+  },
+  "index.R": {
+    "bones": [
+      "DEF-index.01.R",
+      "DEF-index.02.R",
+      "DEF-index.03.R"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      41.07790176411136,
+      32.655392431122145,
+      27.882834753056592
+    ]
+  },
+  "thumb.R": {
+    "bones": [
+      "DEF-thumb.01.R",
+      "DEF-thumb.02.R",
+      "DEF-thumb.03.R"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      24.249014739494985,
+      19.105295297155156,
+      19.435053316103065
+    ]
+  },
+  "pinky.L": {
+    "bones": [
+      "DEF-pinky.01.L",
+      "DEF-pinky.02.L",
+      "DEF-pinky.03.L"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      35.11480704922082,
+      27.60213597910106,
+      23.503837976440213
+    ]
+  },
+  "ring.L": {
+    "bones": [
+      "DEF-ring.01.L",
+      "DEF-ring.02.L",
+      "DEF-ring.03.L"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      40.0285005101569,
+      31.761628670861562,
+      27.129585727049076
+    ]
+  },
+  "middle.L": {
+    "bones": [
+      "DEF-middle.01.L",
+      "DEF-middle.02.L",
+      "DEF-middle.03.L"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      41.84495404274219,
+      33.312381373802246,
+      28.39895808799532
+    ]
+  },
+  "index.L": {
+    "bones": [
+      "DEF-index.01.L",
+      "DEF-index.02.L",
+      "DEF-index.03.L"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      41.07792016371648,
+      32.6553944584823,
+      27.882841016022724
+    ]
+  },
+  "thumb.L": {
+    "bones": [
+      "DEF-thumb.01.L",
+      "DEF-thumb.02.L",
+      "DEF-thumb.03.L"
+    ],
+    "vertices": 392,
+    "lengths_mm": [
+      24.249023628039325,
+      19.105303819418445,
+      19.43505964515389
+    ]
+  }
+}
