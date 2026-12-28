@@ -1,0 +1,125 @@
+{
+  "matched_through_s": 17.8,
+  "length_variation_mm": {
+    "0-1": 0.0007379468478507789,
+    "3-13": 0.0016550391879199822,
+    "13-14": 0.0017998785084016866,
+    "4-5": 0.0012602845434472876,
+    "5-6": 0.001370065358385908,
+    "7-8": 0.0016769599797683554,
+    "8-9": 0.0009983294985138613,
+    "10-11": 0.0010804818983967124,
+    "11-12": 0.0015597077551721128,
+    "14-16": 0.0010699737892361227
+  },
+  "results": [
+    {
+      "winner": 7,
+      "loser": 9,
+      "attack": "dwarf",
+      "target": "orc",
+      "block_s": null,
+      "finish_s": 19.566666666666666,
+      "tip_error_mm": 0.0001308466324023011,
+      "chest_200ms_mm": 249.31104721205494,
+      "settled_hip_drop_mm": 325.9999752044678,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 20,
+      "loser": 19,
+      "attack": "human",
+      "target": "dwarf",
+      "block_s": 20.133333333333333,
+      "finish_s": 21.3,
+      "tip_error_mm": 2.5439962149029216e-05,
+      "chest_200ms_mm": 212.0819983524149,
+      "settled_hip_drop_mm": 156.99997544288635,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 23,
+      "loser": 22,
+      "attack": "orc",
+      "target": "human",
+      "block_s": 20.5,
+      "finish_s": 21.8,
+      "tip_error_mm": -1.7682753277251106e-05,
+      "chest_200ms_mm": 418.1037909804166,
+      "settled_hip_drop_mm": 311.99997663497925,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 13,
+      "loser": 11,
+      "attack": "dwarf",
+      "target": "human",
+      "block_s": null,
+      "finish_s": 20.766666666666666,
+      "tip_error_mm": -1.641481349630436e-05,
+      "chest_200ms_mm": 273.45743802091937,
+      "settled_hip_drop_mm": 311.99997663497925,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 12,
+      "loser": 10,
+      "attack": "human",
+      "target": "orc",
+      "block_s": 20.933333333333334,
+      "finish_s": 22.1,
+      "tip_error_mm": 3.6201332166349576e-05,
+      "chest_200ms_mm": 216.7690598312787,
+      "settled_hip_drop_mm": 325.9999752044678,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 4,
+      "loser": 0,
+      "attack": "orc",
+      "target": "human",
+      "block_s": 21.4,
+      "finish_s": 22.7,
+      "tip_error_mm": -6.678401933031541e-05,
+      "chest_200ms_mm": 418.1036563482553,
+      "settled_hip_drop_mm": 311.99997663497925,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 29,
+      "loser": 27,
+      "attack": "human",
+      "target": "orc",
+      "block_s": 21.233333333333334,
+      "finish_s": 22.4,
+      "tip_error_mm": 7.574012213067138e-05,
+      "chest_200ms_mm": 216.76930735720714,
+      "settled_hip_drop_mm": 325.9999752044678,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 5,
+      "loser": 6,
+      "attack": "orc",
+      "target": "dwarf",
+      "block_s": null,
+      "finish_s": 21.433333333333334,
+      "tip_error_mm": 8.319691669964047e-06,
+      "chest_200ms_mm": 353.433789221639,
+      "settled_hip_drop_mm": 156.99997544288635,
+      "post_settle_motion_mm": 0.0
+    },
+    {
+      "winner": 18,
+      "loser": 17,
+      "attack": "dwarf",
+      "target": "human",
+      "block_s": 21.566666666666666,
+      "finish_s": 22.8,
+      "tip_error_mm": -6.655216618252358e-05,
+      "chest_200ms_mm": 287.22560870343784,
+      "settled_hip_drop_mm": 311.99997663497925,
+      "post_settle_motion_mm": 0.0
+    }
+  ]
+}

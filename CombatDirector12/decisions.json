@@ -1,0 +1,1823 @@
+[
+  {
+    "group": 3,
+    "frame": 25,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.8598651051379005
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 0,
+    "frame": 29,
+    "attacker": 1,
+    "defender": 0,
+    "slot": 0,
+    "energy": [
+      0.9271896361201309,
+      0.7981919087974699
+    ],
+    "attack": "comet",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.45,
+    "new_target": false,
+    "follow": 50
+  },
+  {
+    "group": 5,
+    "frame": 27,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      0.9244622004591145,
+      0.819562660028755
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 29,
+    "attacker": 23,
+    "defender": 22,
+    "slot": 0,
+    "energy": [
+      0.7494379245285449,
+      0.7934013964200812
+    ],
+    "attack": "comet",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 2,
+    "frame": 27,
+    "attacker": 8,
+    "defender": 7,
+    "slot": 0,
+    "energy": [
+      0.8622626463438607,
+      0.8749051277690986
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 1,
+    "frame": 32,
+    "attacker": 6,
+    "defender": 5,
+    "slot": 2,
+    "energy": [
+      0.8866027781987187,
+      0.9046488202931268
+    ],
+    "attack": "comet",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 49
+  },
+  {
+    "group": 6,
+    "frame": 29,
+    "attacker": 20,
+    "defender": 19,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.9670260500118556
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 3.25,
+    "new_target": false,
+    "follow": 46
+  },
+  {
+    "group": 8,
+    "frame": 32,
+    "attacker": 28,
+    "defender": 27,
+    "slot": 0,
+    "energy": [
+      0.955244473585654,
+      0.9314119396173279
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.45,
+    "new_target": false,
+    "follow": 48
+  },
+  {
+    "group": 4,
+    "frame": 36,
+    "attacker": 16,
+    "defender": 13,
+    "slot": 3,
+    "energy": [
+      0.9869233085910363,
+      0.8554230632106233
+    ],
+    "attack": "comet",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 57
+  },
+  {
+    "group": 3,
+    "frame": 52,
+    "attacker": 11,
+    "defender": 10,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.8399651051378998
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 56,
+    "attacker": 26,
+    "defender": 22,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7924013964200805
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 76
+  },
+  {
+    "group": 2,
+    "frame": 63,
+    "attacker": 9,
+    "defender": 7,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.9054051277690975
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 81
+  },
+  {
+    "group": 6,
+    "frame": 78,
+    "attacker": 21,
+    "defender": 19,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.9394260500118542
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 8,
+    "frame": 82,
+    "attacker": 29,
+    "defender": 27,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.9038119396173266
+    ],
+    "attack": "comet",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 103
+  },
+  {
+    "group": 0,
+    "frame": 82,
+    "attacker": 4,
+    "defender": 0,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.8146919087974683
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 103
+  },
+  {
+    "group": 3,
+    "frame": 81,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      0.9679999999999984,
+      0.8578651051378989
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 5,
+    "frame": 83,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      0.8987622004591129,
+      1.0
+    ],
+    "attack": "drive",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 101
+  },
+  {
+    "group": 4,
+    "frame": 89,
+    "attacker": 14,
+    "defender": 13,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.7782230632106218
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 3.25,
+    "new_target": false,
+    "follow": 106
+  },
+  {
+    "group": 1,
+    "frame": 101,
+    "attacker": 6,
+    "defender": 5,
+    "slot": 2,
+    "energy": [
+      0.8302027781987167,
+      0.9282488202931248
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 6,
+    "frame": 107,
+    "attacker": 20,
+    "defender": 19,
+    "slot": 0,
+    "energy": [
+      0.875099999999998,
+      0.9321260500118533
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.45,
+    "new_target": false,
+    "follow": 128
+  },
+  {
+    "group": 7,
+    "frame": 111,
+    "attacker": 25,
+    "defender": 22,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.6900013964200791
+    ],
+    "attack": "comet",
+    "defense": "evade",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 3,
+    "frame": 108,
+    "attacker": 11,
+    "defender": 10,
+    "slot": 0,
+    "energy": [
+      0.9679999999999984,
+      0.8379651051378982
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 3.25,
+    "new_target": false,
+    "follow": 126
+  },
+  {
+    "group": 2,
+    "frame": 114,
+    "attacker": 8,
+    "defender": 7,
+    "slot": 0,
+    "energy": [
+      0.9940626463438584,
+      0.7967051277690962
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 0,
+    "frame": 135,
+    "attacker": 2,
+    "defender": 0,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.7248919087974669
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 4,
+    "frame": 137,
+    "attacker": 15,
+    "defender": 13,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.7506230632106204
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 3.25,
+    "new_target": false,
+    "follow": 157
+  },
+  {
+    "group": 7,
+    "frame": 141,
+    "attacker": 24,
+    "defender": 22,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.8090013964200782
+    ],
+    "attack": "comet",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 2,
+    "frame": 146,
+    "attacker": 9,
+    "defender": 7,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.8146051277690953
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 166
+  },
+  {
+    "group": 5,
+    "frame": 153,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      0.9045622004591111,
+      0.9857999999999982
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 8,
+    "frame": 155,
+    "attacker": 29,
+    "defender": 27,
+    "slot": 3,
+    "energy": [
+      0.968799999999998,
+      0.9526119396173246
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 172
+  },
+  {
+    "group": 3,
+    "frame": 157,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.791465105137897
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 177
+  },
+  {
+    "group": 6,
+    "frame": 159,
+    "attacker": 21,
+    "defender": 19,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.9360260500118519
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 1,
+    "frame": 157,
+    "attacker": 6,
+    "defender": 5,
+    "slot": 2,
+    "energy": [
+      0.7982027781987151,
+      1.0
+    ],
+    "attack": "drive",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 174
+  },
+  {
+    "group": 0,
+    "frame": 168,
+    "attacker": 3,
+    "defender": 0,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.7427919087974659
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 171,
+    "attacker": 26,
+    "defender": 22,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.8206013964200773
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 6,
+    "frame": 188,
+    "attacker": 20,
+    "defender": 19,
+    "slot": 0,
+    "energy": [
+      0.7816999999999957,
+      0.928726050011851
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 2,
+    "frame": 198,
+    "attacker": 8,
+    "defender": 7,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.712205127769094
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 199,
+    "attacker": 23,
+    "defender": 22,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.8133013964200766
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false,
+    "follow": 216
+  },
+  {
+    "group": 0,
+    "frame": 204,
+    "attacker": 4,
+    "defender": 0,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7606919087974651
+    ],
+    "attack": "comet",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 222
+  },
+  {
+    "group": 5,
+    "frame": 205,
+    "attacker": 28,
+    "defender": 17,
+    "slot": 1,
+    "energy": [
+      1.0,
+      1.0
+    ],
+    "attack": "comet",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.45,
+    "new_target": true,
+    "follow": 223
+  },
+  {
+    "group": 3,
+    "frame": 209,
+    "attacker": 16,
+    "defender": 10,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.6890651051378957
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 3.25,
+    "new_target": true
+  },
+  {
+    "group": 4,
+    "frame": 218,
+    "attacker": 15,
+    "defender": 13,
+    "slot": 1,
+    "energy": [
+      0.8939999999999979,
+      0.9246230632106182
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 6,
+    "frame": 215,
+    "attacker": 21,
+    "defender": 19,
+    "slot": 3,
+    "energy": [
+      0.9679999999999984,
+      0.9340260500118502
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 8,
+    "frame": 225,
+    "attacker": 29,
+    "defender": 27,
+    "slot": 3,
+    "energy": [
+      0.8934999999999961,
+      0.9573119396173226
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 246
+  },
+  {
+    "group": 1,
+    "frame": 226,
+    "attacker": 6,
+    "defender": 5,
+    "slot": 2,
+    "energy": [
+      0.7977027781987133,
+      0.9794999999999983
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 243
+  },
+  {
+    "group": 2,
+    "frame": 231,
+    "attacker": 9,
+    "defender": 7,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7238051277690931
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 249
+  },
+  {
+    "group": 3,
+    "frame": 239,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7132651051378948
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 247,
+    "attacker": 26,
+    "defender": 22,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7857013964200753
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 267
+  },
+  {
+    "group": 6,
+    "frame": 249,
+    "attacker": 20,
+    "defender": 19,
+    "slot": 0,
+    "energy": [
+      0.7496999999999941,
+      0.9267260500118495
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 0,
+    "frame": 250,
+    "attacker": 2,
+    "defender": 0,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.6645919087974637
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.9,
+    "new_target": false,
+    "follow": 269
+  },
+  {
+    "group": 5,
+    "frame": 255,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.9975999999999986
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 4,
+    "frame": 260,
+    "attacker": 11,
+    "defender": 13,
+    "slot": 3,
+    "energy": [
+      1.0,
+      1.0
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.9,
+    "new_target": true,
+    "reply": 279
+  },
+  {
+    "group": 3,
+    "frame": 270,
+    "attacker": 16,
+    "defender": 10,
+    "slot": 1,
+    "energy": [
+      0.9679999999999984,
+      0.687065105137894
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 1,
+    "frame": 276,
+    "attacker": 1,
+    "defender": 5,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.858199999999997
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": true,
+    "reply": 296
+  },
+  {
+    "group": 2,
+    "frame": 277,
+    "attacker": 8,
+    "defender": 7,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.6151051277690918
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 6,
+    "frame": 283,
+    "attacker": 21,
+    "defender": 19,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.9509260500118486
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 303
+  },
+  {
+    "group": 5,
+    "frame": 283,
+    "attacker": 28,
+    "defender": 17,
+    "slot": 1,
+    "energy": [
+      0.9002999999999979,
+      0.9902999999999977
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 8,
+    "frame": 298,
+    "attacker": 29,
+    "defender": 27,
+    "slot": 3,
+    "energy": [
+      0.849699999999994,
+      0.9935119396173206
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 315
+  },
+  {
+    "group": 7,
+    "frame": 300,
+    "attacker": 23,
+    "defender": 22,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.6833013964200739
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 0,
+    "frame": 303,
+    "attacker": 3,
+    "defender": 0,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.6243919087974624
+    ],
+    "attack": "comet",
+    "defense": "evade",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 3,
+    "frame": 304,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7175651051378931
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 2,
+    "frame": 306,
+    "attacker": 9,
+    "defender": 7,
+    "slot": 3,
+    "energy": [
+      0.968799999999998,
+      0.5826051277690911
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 4,
+    "frame": 311,
+    "attacker": 15,
+    "defender": 13,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.8912999999999986
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 5,
+    "frame": 315,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      0.9742999999999984,
+      1.0
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 1,
+    "frame": 324,
+    "attacker": 14,
+    "defender": 5,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.7620999999999956
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 3.25,
+    "new_target": true,
+    "follow": 342
+  },
+  {
+    "group": 7,
+    "frame": 329,
+    "attacker": 26,
+    "defender": 22,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.6760013964200732
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 346
+  },
+  {
+    "group": 0,
+    "frame": 331,
+    "attacker": 4,
+    "defender": 0,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7496919087974616
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 3,
+    "frame": 333,
+    "attacker": 16,
+    "defender": 10,
+    "slot": 1,
+    "energy": [
+      0.9611999999999967,
+      0.7102651051378923
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 3.25,
+    "new_target": false,
+    "follow": 351
+  },
+  {
+    "group": 6,
+    "frame": 335,
+    "attacker": 25,
+    "defender": 19,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.8548260500118472
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 2.9,
+    "new_target": true,
+    "follow": 356
+  },
+  {
+    "group": 2,
+    "frame": 341,
+    "attacker": 8,
+    "defender": 7,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.6131051277690902
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 4,
+    "frame": 342,
+    "attacker": 11,
+    "defender": 13,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.8902999999999979
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 362
+  },
+  {
+    "group": 5,
+    "frame": 347,
+    "attacker": 28,
+    "defender": 17,
+    "slot": 1,
+    "energy": [
+      0.8871999999999962,
+      1.0
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 8,
+    "frame": 343,
+    "attacker": 24,
+    "defender": 27,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.8722119396173194
+    ],
+    "attack": "drive",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.45,
+    "new_target": true,
+    "reply": 363
+  },
+  {
+    "group": 0,
+    "frame": 365,
+    "attacker": 3,
+    "defender": 0,
+    "slot": 2,
+    "energy": [
+      0.9994999999999983,
+      0.7738919087974607
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 384
+  },
+  {
+    "group": 2,
+    "frame": 364,
+    "attacker": 9,
+    "defender": 7,
+    "slot": 3,
+    "energy": [
+      0.9493999999999962,
+      0.5932051277690895
+    ],
+    "attack": "drive",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 383
+  },
+  {
+    "group": 1,
+    "frame": 376,
+    "attacker": 6,
+    "defender": 5,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.7155999999999944
+    ],
+    "attack": "comet",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 397
+  },
+  {
+    "group": 7,
+    "frame": 378,
+    "attacker": 23,
+    "defender": 22,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.5610013964200719
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.24,
+    "v": 3.25,
+    "new_target": false,
+    "follow": 398
+  },
+  {
+    "group": 5,
+    "frame": 382,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      0.9800999999999966,
+      1.0
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 401
+  },
+  {
+    "group": 3,
+    "frame": 383,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.688965105137891
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 6,
+    "frame": 387,
+    "attacker": 20,
+    "defender": 19,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.8524260500118458
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false,
+    "follow": 403
+  },
+  {
+    "group": 4,
+    "frame": 390,
+    "attacker": 15,
+    "defender": 13,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.7941999999999965
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.9,
+    "new_target": false,
+    "follow": 410
+  },
+  {
+    "group": 8,
+    "frame": 396,
+    "attacker": 29,
+    "defender": 27,
+    "slot": 3,
+    "energy": [
+      0.9507999999999913,
+      0.7446119396173181
+    ],
+    "attack": "cyclone",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 417
+  },
+  {
+    "group": 3,
+    "frame": 412,
+    "attacker": 16,
+    "defender": 10,
+    "slot": 1,
+    "energy": [
+      0.8425999999999947,
+      0.6816651051378902
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.45,
+    "new_target": false,
+    "follow": 428
+  },
+  {
+    "group": 2,
+    "frame": 411,
+    "attacker": 8,
+    "defender": 7,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.4593051277690886
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.45,
+    "new_target": false,
+    "follow": 431
+  },
+  {
+    "group": 0,
+    "frame": 416,
+    "attacker": 1,
+    "defender": 0,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.6651919087974594
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.9,
+    "new_target": true
+  },
+  {
+    "group": 1,
+    "frame": 430,
+    "attacker": 14,
+    "defender": 5,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.6383999999999929
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 425,
+    "attacker": 26,
+    "defender": 22,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.5523013964200706
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 5,
+    "frame": 433,
+    "attacker": 28,
+    "defender": 17,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.8975999999999986
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 6,
+    "frame": 434,
+    "attacker": 21,
+    "defender": 19,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.8185260500118444
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 451
+  },
+  {
+    "group": 4,
+    "frame": 441,
+    "attacker": 11,
+    "defender": 13,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.7602999999999952
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.47,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 458
+  },
+  {
+    "group": 0,
+    "frame": 439,
+    "attacker": 4,
+    "defender": 0,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.6452919087974587
+    ],
+    "attack": "drive",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false,
+    "reply": 459
+  },
+  {
+    "group": 8,
+    "frame": 449,
+    "attacker": 24,
+    "defender": 27,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.6548119396173167
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 470
+  },
+  {
+    "group": 1,
+    "frame": 454,
+    "attacker": 6,
+    "defender": 5,
+    "slot": 2,
+    "energy": [
+      1.0,
+      0.6310999999999921
+    ],
+    "attack": "drive",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false,
+    "reply": 475
+  },
+  {
+    "group": 7,
+    "frame": 454,
+    "attacker": 23,
+    "defender": 22,
+    "slot": 0,
+    "energy": [
+      0.8939999999999979,
+      0.5450013964200698
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 3,
+    "frame": 462,
+    "attacker": 2,
+    "defender": 10,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.654065105137889
+    ],
+    "attack": "comet",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 2.9,
+    "new_target": true,
+    "follow": 478
+  },
+  {
+    "group": 5,
+    "frame": 461,
+    "attacker": 18,
+    "defender": 17,
+    "slot": 2,
+    "energy": [
+      0.9740999999999945,
+      0.8839999999999979
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.42,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 2,
+    "frame": 462,
+    "attacker": 9,
+    "defender": 7,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.4254051277690879
+    ],
+    "attack": "vault",
+    "defense": "counter",
+    "side": 2,
+    "y": 1.35,
+    "v": 2.9,
+    "new_target": false,
+    "reply": 483
+  },
+  {
+    "group": 6,
+    "frame": 486,
+    "attacker": 25,
+    "defender": 19,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.6972260500118431
+    ],
+    "attack": "comet",
+    "defense": "evade",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 7,
+    "frame": 485,
+    "attacker": 26,
+    "defender": 22,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.5251013964200691
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.35,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 4,
+    "frame": 491,
+    "attacker": 15,
+    "defender": 13,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.6389999999999939
+    ],
+    "attack": "cyclone",
+    "defense": "evade",
+    "side": 1,
+    "y": 1.24,
+    "v": 2.45,
+    "new_target": false
+  },
+  {
+    "group": 0,
+    "frame": 492,
+    "attacker": 1,
+    "defender": 0,
+    "slot": 0,
+    "energy": [
+      1.0,
+      0.5176919087974575
+    ],
+    "attack": "cyclone",
+    "defense": "evade",
+    "side": 1,
+    "y": 1.38,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 5,
+    "frame": 494,
+    "attacker": 28,
+    "defender": 17,
+    "slot": 1,
+    "energy": [
+      0.9679999999999984,
+      0.8955999999999971
+    ],
+    "attack": "cyclone",
+    "defense": "block",
+    "side": 1,
+    "y": 1.34,
+    "v": 2.9,
+    "new_target": false
+  },
+  {
+    "group": 8,
+    "frame": 502,
+    "attacker": 29,
+    "defender": 27,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.5587119396173154
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.42,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 1,
+    "frame": 503,
+    "attacker": 14,
+    "defender": 5,
+    "slot": 1,
+    "energy": [
+      1.0,
+      0.509799999999991
+    ],
+    "attack": "drive",
+    "defense": "block",
+    "side": 1,
+    "y": 1.38,
+    "v": 3.25,
+    "new_target": false
+  },
+  {
+    "group": 3,
+    "frame": 509,
+    "attacker": 12,
+    "defender": 10,
+    "slot": 3,
+    "energy": [
+      1.0,
+      0.6390651051378876
+    ],
+    "attack": "vault",
+    "defense": "block",
+    "side": 2,
+    "y": 1.47,
+    "v": 3.25,
+    "new_target": false
+  }
+]
